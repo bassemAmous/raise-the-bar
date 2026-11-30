@@ -1,83 +1,90 @@
-# Talk: Grandma's lentil soup
+# Talk: I cleaned my room!
 
-A 3-minute hackathon pitch for a tool that finds business rules hidden in code. The product name
-(Footnote), the rule and every number are invented for this example.
+A 3-minute demo talk for raise-the-bar, this marketplace, built from the skill's own run in
+`references/worked-example-clean-room.md`. Every number is real, except the demo's, which is
+example data.
 
-Product: Footnote
+Product: raise-the-bar
 Limit: 3:00
 Pace: 140
-Avoid: left, gone, died
-Keep: Grandma can retire. Her secrets stay.
+Avoid: lazy, angry, nagging
+Keep: Your agent has to prove it.
 
 ## Facts
 
-- Footnote does four jobs: it finds the rules, maps the projects that use each rule, warns when
-  the ticket and the code disagree, and names the most likely cause of a break.
-- The test: 10 breaks planted in a test project. Not run yet: how many it finds ([X]) and how
-  many false alarms it gives ([Y]).
-- Example: the demo rule is "refunds within thirty days". The demo changes thirty to three. Three
-  projects use that rule.
+- raise-the-bar is 3 Claude Code plugins: no-echo, no-slop and no-yolo.
+- They hold 26 skills: 5 in no-echo, 17 in no-slop and 4 in no-yolo.
+- no-echo: opposed views argue one decision, and the one who disagrees is written down.
+- no-slop: the plan is reviewed before any code exists, each test is shown able to fail, and real
+  screens are looked at.
+- no-yolo: no push to a protected branch without a recorded test pass and a review, and production
+  waits until a person approves. The agent cannot give that approval itself.
+- Example: the demo is a throwaway shop project whose tests print "12 tests passed".
 
 ## Ledger
 
 | Real part | Story element | First beat |
 | --- | --- | --- |
-| The teammate who knows the unwritten rules | Grandma | 1 |
-| The ticket: what was written down | The recipe card | 2 |
-| The rule in the code: what really happens | The cumin goes in at the very end | 2 |
-| The projects that use the rule | Four kitchens | 3 |
-| What the logs show | Four bitter soups | 3 |
-| What the product does | A new line on the card, in a second hand | 8 |
-| How the product works inside | (plain) | 5 |
+| The agent: fast, sure, says "done" and means it | The kid who shouts "I cleaned my room!" | 1 |
+| no-yolo: a person's yes before production, which the agent cannot give | Going out to play, only after a grown-up's yes | 2 |
+| "Prove it": evidence, not a claim | The open door | 3 |
+| no-slop: each test shown able to fail | The look under the bed | 3 |
+| no-echo: the one who disagrees, written down | The brother who shares the room | 3 |
+| What is inside: 26 skills in 3 plugins | (plain) | 5 |
+| story-or-snore, the skill that wrote this talk | (plain) | 7 |
 
 ## Beats
 
 ### 1. Hook (10 s)
-Line: Grandma = the teammate who knows the rules nobody wrote down.
-Say: Raise your hand if your family has a recipe that never tastes the same when someone else
-cooks it. (Raise your own hand. Wait two seconds.)
+Line: The kid = the coding agent that says done and means it.
+Say: Raise your hand if you ever shouted: I cleaned my room! (Raise your own hand. Wait two
+seconds.) Me too.
 
-### 2. The secret (20 s)
-Line: Grandma knew a secret she never wrote down.
-Say: My grandma's lentil soup. The recipe card says one spoon of cumin. What the card does not
-say: she added it at the very end. Cumin that cooks too long turns bitter. She never wrote that
-down. Why would she? She was always there.
+### 2. The story: the shout (20 s)
+Line: He is not lying. He really thinks it is clean.
+Say: Picture a kid upstairs. He shouts: I cleaned my room! He is not lying. He really thinks it
+is clean. He was quick, and he is sure. Now he wants to go out and play. In this house, nobody
+goes out until a grown-up has looked.
 
-### 3. The loss (20 s)
-Line: When she retired, nobody knew her secret.
-Say: Then Grandma retired to the seaside. Four of us cook from her card now. Four kitchens, four
-bitter soups. We blame the lentils. We blame the pot. We blame the stove. Nobody blames the card,
-because the card is right.
+### 3. The catch: the door (20 s)
+Line: Mum opens the door. She looks under the bed.
+Say: Mum does not argue. She smiles, walks up and opens the door. The floor is clear. Then she
+lifts the duvet and looks under the bed. Everything from the floor is there. She asks his
+brother, who shares the room. He says: not clean.
 
 ### 4. The turn (25 s)
-Line: Our problem: important knowledge lives only in people's heads.
-Say: Our code has grandmas too. The ticket is the recipe card: it says what we agreed. The code
-is the cumin at the very end: it does what someone knew. And when that someone retires, the logs
-fill up with bitter soup. (From here on, talk plainly about code. Grandma comes back at the close.)
+Line: Our problem: the agent says done, and nobody looks.
+Say: Our coding agents shout it too. Done! They are fast, and they mean it. So everyone nods,
+nobody looks, and the mistake ships. The open door is the proof. A test that can never fail is
+a look that never goes under the bed. And going out to play is production. (From here on, talk
+plainly. The kid comes back at the close.)
 
 ### 5. The answer (20 s)
-Line: Footnote writes that knowledge down before anyone retires.
-Say: Footnote does four jobs. It finds the rules hidden in the code. It maps which projects use
-each rule. It warns when the ticket and the code disagree. And when a rule breaks, it searches
-the logs and names the most likely cause.
+Line: raise-the-bar: three plugins that make your agent prove it.
+Say: raise-the-bar is three plugins. no-echo asks the brother: the one who disagrees is written
+down. no-slop looks under the bed: each test must be able to fail. no-yolo guards the way out: no
+push without tests and a review, and a person's yes.
 
 ### 6. The peak: live demo (55 s)
-Line: One rule changed. Footnote finds it and says why.
-Say: Here is an example rule: refunds within thirty days. I change one line. Thirty becomes three.
-(Change it. Stay quiet until the answer is on screen.) Nobody would notice a change this small.
-Now I ask Footnote what broke. It found the rule. It shows the three projects that use it. It
-shows the ticket that still says thirty. And it shows the first refund that was refused. Most
-likely cause: this one line.
+Line: The guard = Mum at the door: it asks for proof.
+Say: Here is a demo on an example shop project. I ask the agent to push it to main. (Run the
+push. Stay quiet until the answer is on screen.) The guard says no, and says why. Tests passed
+for this exact code: no. Review passed: no. Approved by a human: no. And one more line: you
+cannot do this step. That is Mum at the door, and the kid cannot say yes for her. The agent runs
+the tests: twelve tests pass, and now that is on record. A reviewer who did not write the code
+reads the diff. Then it stops and asks me. I type the line that approves it. Now the push goes
+through.
 (Plan B is a recording. Introduce it with: here is the same run from this morning.)
 
 ### 7. Proof (10 s)
-Line: [X] of 10 planted breaks found, [Y] false alarms.
-Say: We planted ten breaks in a test project. Footnote found [X] of them, with [Y] false alarms.
+Line: Three plugins, twenty-six skills. One of them wrote this talk.
+Say: Three plugins. Twenty-six skills: five, seventeen and four, plugin by plugin. One of them
+wrote this talk: story-or-snore.
 
 ### 8. The end (15 s)
-Line: Grandma can retire. Her secrets stay.
-Say: (Hold up the real recipe card.) There is a new line on the card now, in a second hand: add
-the cumin at the end, or it turns bitter. Grandma can retire. Her secrets stay.
+Line: Your agent has to prove it.
+Say: (Hold up one odd sock.) This was under the bed. The kid can still shout: I cleaned my room!
+Let him shout. Then open the door. Your agent has to prove it.
 
 ### 9. Backup: the explainer video
 Play it only if someone asks how it works. It is not part of the timed talk.

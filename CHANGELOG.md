@@ -3,6 +3,21 @@
 A plugin's `version` changes whenever its files change. People who already installed a plugin get
 the new copy only then.
 
+## 0.3.3
+
+`no-echo` 0.3.3. `no-slop` stays at 0.3.1 and `no-yolo` at 0.3.0.
+
+### Changed
+
+- `story-or-snore`: the worked example is now the skill run on this marketplace, a kid who shouts
+  "I cleaned my room!". It shows the parts list, all six options with their scores, the pick, the
+  ledger and what the check caught on the first draft. It lives in
+  `references/worked-example-clean-room.md`.
+- `story-or-snore`: `assets/example-talk.md` is the same story as a 3-minute demo talk, and it
+  passes `check-story.mjs`. Its numbers come from this repository: 3 plugins and 26 skills.
+- `story-or-snore`: the other references and the tests use the same story. The tests check the
+  same rules as before.
+
 ## 0.3.2
 
 `no-echo` 0.3.2 and `no-slop` 0.3.1. `no-yolo` stays at 0.3.0.

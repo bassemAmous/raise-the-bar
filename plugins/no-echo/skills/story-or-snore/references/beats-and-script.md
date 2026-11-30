@@ -18,32 +18,32 @@ it, and the deck is built from it. A full one is in `assets/example-talk.md`. Th
 ```
 # Talk: <name of the story>
 
-Product: Footnote
+Product: raise-the-bar
 Limit: 3:00
 Pace: 140
-Avoid: left, gone
-Keep: Grandma can retire. Her secrets stay.
+Avoid: lazy, angry
+Keep: Your agent has to prove it.
 Allow: bridge
 
 ## Facts
 
-- Footnote does four jobs: it finds the rules, maps the projects, warns and names the cause.
-- The test: 10 breaks planted in a test project. The results are not measured yet.
-- Example: the demo rule is "refunds within thirty days".
+- raise-the-bar is 3 Claude Code plugins, with 26 skills.
+- no-yolo: no push without tests and a review on record, and a person's yes before production.
+- Example: the demo is a throwaway shop project with 12 tests.
 
 ## Ledger
 
 | Real part | Story element | First beat |
 | --- | --- | --- |
-| The ticket | The recipe card | 2 |
-| How it works inside | (plain) | 5 |
+| The agent | The kid who shouts "I cleaned my room!" | 1 |
+| What is inside | (plain) | 5 |
 
 ## Beats
 
 ### 1. Hook (10 s)
-Line: Grandma = the teammate who knows the rules nobody wrote down.
-Say: Raise your hand if your family has a recipe that never tastes the same when someone else
-cooks it. (Raise your own hand. Wait two seconds.)
+Line: The kid = the coding agent that says done and means it.
+Say: Raise your hand if you ever shouted: I cleaned my room! (Raise your own hand. Wait two
+seconds.)
 
 ### 9. Backup: the video
 ```
@@ -80,12 +80,12 @@ Write it before the first beat. One row per real part:
 
 | Real part | Story element | First beat |
 |---|---|---|
-| The teammate who knows the unwritten rules | Grandma | 1 |
-| The ticket: what was written down | The recipe card | 2 |
-| The rule in the code: what really happens | The cumin goes in at the very end | 2 |
-| The projects that use the rule | Four kitchens | 3 |
-| What the logs show | Four bitter soups | 3 |
-| What the product does | A new line on the card, in a second hand | 8 |
+| The agent: fast, sure, says "done" and means it | The kid who shouts "I cleaned my room!" | 1 |
+| no-yolo: a person's yes before production, which the agent cannot give | Going out to play, only after a grown-up's yes | 2 |
+| "Prove it": evidence, not a claim | The open door | 3 |
+| no-slop: each test shown able to fail | The look under the bed | 3 |
+| no-echo: the one who disagrees, written down | The brother who shares the room | 3 |
+| What is inside: 26 skills in 3 plugins | (plain) | 5 |
 
 Check every line you write against it. If a story element needs a second meaning, choose a new
 element. A story element nobody says out loud is removed from the ledger.
@@ -97,14 +97,14 @@ Seconds per beat for a slot of 3, 5 or 10 minutes. Copy the column for your slot
 | # | Beat | 3:00 | 5:00 | 10:00 | What happens |
 |---|---|---|---|---|---|
 | 1 | Hook | 10 | 15 | 15 | A show of hands on the everyday version, within the first 10 seconds. Pause two seconds and look at the hands. No product name. |
-| 2 | The secret | 20 | 30 | 50 | The person who knows, and the one concrete detail. Why was it never written down? "Why would she? She was always there." |
-| 3 | The loss | 20 | 30 | 50 | The gentle loss. The copies go wrong, and everyone blames the wrong thing. |
-| 4 | The turn | 25 | 35 | 60 | "Our code has grandmas too." Say the ledger out loud. Then leave the story and speak plainly. |
+| 2 | The story | 20 | 30 | 50 | The main character, what they believe, and the one concrete detail. After this beat a stranger can retell it. |
+| 3 | The catch | 20 | 30 | 50 | What goes wrong, told gently. Someone finally looks, or everyone blames the wrong thing. |
+| 4 | The turn | 25 | 35 | 60 | One line brings it home: "Our coding agents shout it too." Say the ledger out loud. Then leave the story and speak plainly. |
 | 5 | Why the obvious fixes fail | none | 25 | 60 | Why the usual tools do not solve it. One picture or one small table. |
 | 6 | The answer | 20 | 35 | 75 | The product and its jobs, one plain line each. |
 | 7 | The peak: live demo | 55 | 85 | 180 | One change, one answer. Stay quiet while it runs, then read the result line by line. Plan B is a recording, with the sentence that introduces it. |
-| 8 | Proof | 10 | 15 | 50 | Real numbers only. Placeholders such as `[X] of 10` stay until a real run fills them. |
-| 9 | The end | 15 | 20 | 45 | The real object, one new line, the tagline. Stop and let it land. |
+| 8 | Proof | 10 | 15 | 50 | Real numbers only. Placeholders such as `[X]` stay until a real run fills them. |
+| 9 | The end | 15 | 20 | 45 | The real object, one last line, the tagline. Stop and let it land. |
 |   | **Planned** | 2:55 | 4:50 | 9:45 | The sum of the column, a little under the limit. |
 |   | **Spoken words** | 290 to 420 | 475 to 700 | 960 to 1,400 | About. Under the range the check warns. Over it the check fails. |
 | 10 | Backup | not timed | not timed | not timed | The explainer video, after "Questions?". |
@@ -116,8 +116,8 @@ with the slot is the plain part (beats 5 and 6) and the proof. Under 5 minutes, 
 Then write about 2.3 words for each second (140 a minute), and never less than 70% of that in
 total.
 
-Beat 5 is where added slides land. They cost time, so say how much: two slides of 15 seconds each
-turned a talk just under three minutes into three and a half.
+Beat 5 is where added slides land. They cost time, so say how much: two added slides of 15 seconds
+each add half a minute, enough to take a talk planned at 2:55 past a 3:00 limit.
 
 ## 4. Timing
 
@@ -131,19 +131,20 @@ turned a talk just under three minutes into three and a half.
   seconds are a guess. The other 30% is for the pauses, the show of hands and the quiet part of the
   demo. If one long silent demo takes the talk under 70%, keep the warning and say why in the
   hand-over.
-- Report it like this: "Total 3:20, limit 3:00. To cut 20 seconds, shorten beat 6 to two jobs."
+- Report it like this: "Total 3:20, limit 3:00. To cut 20 seconds, give beat 6 one short line per
+  job."
 - When a slide is added later, change the seconds and run the check again.
 
 ## 5. The visible lines (one per slide, on the slide itself)
 
 Speaker notes do not reach a listener who missed one sentence. A short visible line on every slide
-does. In the worked example the person said the story was confusing without them. The fix was one
-plain line per slide, starting with who the main character stands for:
-- Beat 1: "Grandma = the teammate who knows the rules nobody wrote down."
-- Beat 2: "Grandma knew a secret she never wrote down."
-- Beat 3: "When she retired, nobody knew her secret."
-- Beat 4: "Our problem: important knowledge lives only in people's heads."
-- The answer: "It writes that knowledge down before anyone retires."
+does. Write one plain line per slide, and start with who the main character stands for. The lines
+of the worked example:
+- Beat 1: "The kid = the coding agent that says done and means it."
+- Beat 2: "He is not lying. He really thinks it is clean."
+- Beat 3: "Mum opens the door. She looks under the bed."
+- Beat 4: "Our problem: the agent says done, and nobody looks."
+- The answer: "raise-the-bar: three plugins that make your agent prove it."
 
 Rules for a line:
 - 12 words at most
@@ -156,22 +157,22 @@ Show the lines to the person before you build anything. These are the words they
 
 - Write short sentences, as people speak.
 - Put stage directions in parentheses: "(Raise your own hand as you ask.)", "(Stay quiet until the
-  answer is on screen.)", "(From here on, talk plainly. Grandma comes back at the close.)".
+  answer is on screen.)", "(From here on, talk plainly. The kid comes back at the close.)".
 - The first 15 seconds hold no product name and no definition. The show of hands comes within the
   first 10, also when the hook beat is 15 seconds long.
 - After beats 1 and 2, a stranger can retell the story in one sentence. Try it on one.
 
 ## 7. The object at the end
 
-A real object from the story, held up at the end, beats any slide. In the worked example it was a
-handwritten recipe card with the new line in a second hand. Name the object in the last beat's
-stage direction, and put "bring the object" on the hand-over list.
+A real object from the story, held up at the end, beats any slide. In the worked example it is one
+odd sock, the thing that was under the bed. Name the object in the last beat's stage direction,
+and put "bring the object" on the hand-over list.
 
 ## 8. Honest lines
 
 - Say "most likely cause", not "the cause".
-- Never say "nobody does this". Say what is new: "nobody ties the ticket, the code and the logs
-  together through one rule".
+- Never say "nobody does this". Say plainly what the product does: "the guard refuses the push
+  until a person says yes".
 - Fill proof numbers only from a real run. Until then the placeholders stay visible, and the check
   lists them.
 - Say only numbers that are in `## Facts`. Never add a fact there to make a number pass: a fact

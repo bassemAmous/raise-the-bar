@@ -44,7 +44,7 @@
  * a dozen), digits glued to a name (v2, Q3, B2B), the product's own name, the seconds in a beat
  * heading, the "First beat" column and stage directions.
  *
- * Limits: it compares words and values, not meaning. "Forty restaurants" passes when any fact
+ * Limits: it compares words and values, not meaning. "Forty schools" passes when any fact
  * holds a 40, whatever that 40 counts. It cannot tell whether the story is warm, true or funny,
  * or whether a fact the person gave is right. Claim words are a short list, not a lie detector:
  * "the only" is checked only in a sentence that names the product, because stories use it

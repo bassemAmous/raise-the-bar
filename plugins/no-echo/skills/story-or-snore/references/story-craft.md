@@ -15,23 +15,23 @@
 ## 1. Start from the causal chain, not a theme
 
 Take the causal chain from the parts list and ask: where in everyday life does this exact chain
-happen? For the tool that finds business rules hidden in code, the chain was:
+happen? For the three plugins of this marketplace, the chain was:
 
-> a reason lives only in one head → the copies drift → things go wrong → nobody knows why →
-> someone finds it and writes it down
+> an agent is fast and sure of itself → it says "done" → everyone nods → nobody looks → the
+> mistake ships
 
-Searching for "a story about knowledge" gives libraries and brains, which are stock images.
-Searching for "where does a reason that lives in one head make the copies go wrong" gives a family
-recipe that never tastes the same. That is the difference between a theme and a mechanism.
+Searching for "a story about trust" gives handshakes and shields, which are stock images.
+Searching for "where does someone say done, mean it, and nobody looks" gives a kid who shouts
+"I cleaned my room!" from upstairs. That is the difference between a theme and a mechanism.
 
 ## 2. Worlds to search
 
 Pick worlds the audience has lived in, not worlds they have read about. Most people in a room have
-cooked from a family recipe and played the whisper game. Few have steered a submarine.
+been told to tidy their room and have played the whisper game. Few have steered a submarine.
 
 | World | Mechanisms it carries well |
 |---|---|
-| Family and food | knowledge in one head, copies that drift, the secret ingredient, the recipe card |
+| Family and home | the room that is clean until someone looks, chores shared between brothers and sisters, the spare key, the shopping list everyone adds to |
 | Kids and games | the whisper game (messages change on the way), sharing rules, hide and seek |
 | Home and repair | the one person who knows which fuse, the house built without plans, the leaky roof |
 | Moving house | a big change done in steps while life goes on, the boxes that go first |
@@ -51,17 +51,18 @@ relations carry over (A causes B, B hides C), not when the objects look alike. M
 relations make a stronger analogy. To test an option, walk the causal chain link by link and count
 how many links survive in the story.
 
-From the worked example: "kids sharing one cake" mapped the rule ("the one who cuts picks last")
-but had no step for finding a cause. It was cute and it could not carry the demo. A shallow,
-charming option makes a good opener or closer. It does not make the main story.
+From the worked example: the alphabet song mapped the skill that writes the talk (each note
+carries one letter, each story part one fact) and none of the three plugins. Warmth 5, coverage 2:
+it could not carry the demo. A shallow, charming option makes a good opener or closer. It does not
+make the main story.
 
 ## 4. Scoring (1 to 5 each)
 
 - **Coverage:** the share of parts and causal links that map.
 - **Warmth:** will people smile, feel it, and recognise their own life?
 - **Speed:** can a stranger get it in 30 seconds without hearing about the product?
-- **Demo fit:** does the story have a moment the live demo replays? (the bitter soup, and the
-  broken rule found in the logs)
+- **Demo fit:** does the story have a moment the live demo replays? (Mum at the door, and the
+  guard's list of what nobody has checked yet)
 - **Freshness:** is it free of stock images (section 9)?
 
 Recommend the highest total and break ties towards Warmth, because people retell what they felt.
@@ -71,16 +72,17 @@ do that knowingly.
 ## 5. Stress test: where it breaks
 
 For each option, look for the first wrong idea a listener could take from it:
-- **Wrong cause:** an element suggests a cause that is not the real one. A "bad chef" story blames
-  a person, when the real cause is a note nobody wrote.
-- **Overclaim:** the story implies the product does more than it does. "It knows why" is an
-  overclaim when the product names the most likely cause.
-- **Double meaning:** one element will need two meanings later. Cards that stand for tickets and
-  then for repositories are the bug from the worked example.
-- **Dark loss:** the loss is a death, an illness or a firing. Use the gentlest true version:
-  "retires to the seaside".
-- **Someone mocked:** a listener could feel mocked for their age, gender, origin or job. The person
-  who knows is the expert, never the joke.
+- **Wrong cause:** an element suggests a cause that is not the real one. A "lazy kid" story blames
+  the agent's character, when the real cause is that nobody looked.
+- **Overclaim:** the story implies the product does more than it does. "It catches every bug" is
+  an overclaim when the product refuses a push until tests and a review are on record.
+- **Double meaning:** one element will need two meanings later. In the worked example Mum opened
+  the door (the proof) and also gave the yes to go out (the human approval). The ledger gave each
+  its own element.
+- **Dark loss:** the loss is a death, an illness or a firing. Use the gentlest true version: a
+  move or a retirement.
+- **Someone mocked:** a listener could feel mocked for their age, gender, origin or job. Nobody in
+  the story is the joke: the kid is sincere, never lazy.
 - **Translation:** the key word or idiom does not survive in the talk's language, or the main
   character's name does not work there.
 
@@ -89,8 +91,8 @@ believable.
 
 ## 6. The lunch line
 
-For each option, write the one sentence a listener says to a colleague the next day: "You know
-that tool? It is the one that writes Grandma's cumin trick onto the recipe card." If you cannot
+For each option, write the one sentence a listener says to a colleague the next day: "His AI
+agent is the kid who shouts 'I cleaned my room'. He built the mum who opens the door." If you cannot
 write it, the option is too thin or too tangled. If it does not contain the product's point, the
 story is decoration.
 
@@ -112,14 +114,14 @@ one too many.
 - **Curse of knowledge:** experts skip the steps the audience needs. The story forces those steps
   back in.
 - **Made to Stick (Chip and Dan Heath):** simple, unexpected, concrete, credible, emotional, story.
-  The concrete detail ("at the very end, never earlier") is the strongest of these.
+  The concrete detail ("he pushed it all under the bed") is the strongest of these.
 - **Peak-end rule (Kahneman):** people judge an experience by its peak and its end. Plan both on
   purpose: the demo is the peak, the object and the tagline are the end.
 - **Participation:** a show of hands in the first ten seconds turns listeners into witnesses. Raise
   your own hand as you ask, because people copy you.
 - **Callback:** the ending repeats an object or phrase from the opening, which closes the loop.
-- **What is, what could be (Duarte):** move between the world as it is (bitter soups) and the world
-  with the product (the secret written down).
+- **What is, what could be (Duarte):** move between the world as it is (a room called clean that
+  nobody looked at) and the world with the product (the door opens and someone looks).
 
 ## 9. Stock images to avoid
 
@@ -128,7 +130,7 @@ lighthouse, compass, bridge, rocket or launch, Swiss army knife, North Star, orc
 chess, Lego bricks, "the glue", and a book or temple for "a single source of truth". Use one only
 when the person asked for it, and say why in the option. `check-story.mjs` refuses the ones up to
 Lego in a ledger, unless the talk file allows one by name (`Allow: iceberg`). The cure is to be
-specific: a named dish, a named spice, a named moment.
+specific: a named dish, a named toy, a named moment.
 
 ## 10. The options message
 

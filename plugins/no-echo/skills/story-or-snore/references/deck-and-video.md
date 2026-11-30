@@ -24,16 +24,17 @@ Build these only when the person asks, and only after they said yes to the words
 
 ## 2. A look that does not read as machine-made
 
-What worked in the worked example:
+What to aim for:
 - **Drawings:** inline SVG with a wobble (an `feTurbulence` and `feDisplacementMap` filter, with
   its own filter id per drawing), thick ink strokes with round caps. Colour sits in flat patches a
   few pixels off the outline, like a misprint.
 - **Text:** all of it in ink, never coloured headings. One plain sans face, and one or two
-  handwriting faces only for things written inside the story (Grandma's hand, the family's hand).
-- **One tilted oval stamp per slide,** drawn in ink: "Never written down", "Same card, new cooks".
+  handwriting faces only for things written inside the story (a note taped to a door, a child's
+  hand).
+- **One tilted oval stamp per slide,** drawn in ink: "Not looked at yet", "Under the bed".
 - **Tables:** ticks and crosses drawn as strokes, not typed characters. A highlighted row gets a
   flat marker band.
-- **Colours from the story's world.** A kitchen story took paper, ink, turmeric, tomato and olive.
+- **Colours from the story's world.** A bedroom story takes white paper, ink and crayon colours.
   A moving-house story takes cardboard, tape and marker.
 
 Avoid all of these:
@@ -69,11 +70,11 @@ Say which slides you looked at. A slide nobody looked at is "not checked".
 - **Letters:** check that every face has the language's accented letters. A handwriting face often
   lacks them.
 - **Handwriting quirks:** in some handwriting faces a capital L reads as an S and a "1" as a slash.
-  Write such lines in lowercase and spell numbers as words ("one spoon").
-- **Names:** keep the product's name. Translate the main character, so Grandma is the word people
-  there use for their own grandmother.
-- **Wording rules carry over.** "Retire, never left" needs its equivalent in the new language.
-  Add it to `Avoid:` and run the check on the translated `talk.md`.
+  Write such lines in lowercase and spell numbers as words ("two socks").
+- **Names:** keep the product's name. Translate the characters, so Mum is the word people there
+  use for their own mother.
+- **Wording rules carry over.** "Sincere, never lazy" needs its equivalent in the new language.
+  Add the words to avoid to `Avoid:` and run the check on the translated `talk.md`.
 - **Scope:** ask whether the speaker notes and the video are translated too.
 
 ## 5. A deck other people edit
@@ -90,17 +91,19 @@ A gamified explainer of 60 to 70 seconds, shown after "Questions?" as a backup. 
 the timed talk unless the person wants it to be.
 
 **What it shows**
-- **The quest:** the story's problem, named like a game level ("Quest: the bitter soup").
+- **The quest:** the story's problem, named like a game level ("Quest: the room nobody looked
+  at").
 - **The crew:** each product job is one helper with a name, an ability verb and what it reads:
-  the Reader finds (the code), the Mapper maps (the projects), the Checker warns (the ticket), the
-  Taster explains (the logs).
+  the Brother disagrees (the plan), the Inspector looks under the bed (the tests and the screens),
+  the Doorkeeper waits for a yes (the push).
 - **The status bar:** the helpers' medallions, the clue slots and a counter. Each clue flies into
   its slot as its helper finishes.
-- **The finale:** the story's fix. The card gets its new line, written on in a second hand.
+- **The finale:** the story's fix. The door opens, and the sock comes out from under the bed.
 - **The end card:** the tagline and the music credit.
 
-A timeline that worked, 67 seconds: title 0 to 6, quest 6 to 12, four helpers of about 10 seconds
-each from 12 to 52, finale 52 to 60, ending 60 to 67.
+A timeline to start from, 60 seconds for three helpers: title 0 to 6, quest 6 to 12, three
+helpers of 12 seconds each from 12 to 48, finale 48 to 54, ending 54 to 60. Change it to fit the
+number of helpers, then look at the stills.
 
 **How to build it so it can be checked**
 - One HTML page whose every frame is a pure function of time: a `renderAt(seconds)` function sets

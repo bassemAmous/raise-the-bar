@@ -23,19 +23,20 @@ joke or a metaphor stuck on top of the content is decoration: the room enjoys it
 point. A story whose parts line up with the real thing **is** the content, in a shape people can
 carry out of the room.
 
-A hackathon pitch for "a tool that finds business rules hidden in code" became "Grandma's lentil
-soup":
-- The recipe card is the ticket: what was written down.
-- Grandma adds the cumin at the very end. That habit is the rule in the code: what really happens.
-- Four bitter soups in four kitchens are what the logs show, after she retires to the seaside.
+This skill, run on its own marketplace ("three plugins that make a coding agent prove its work"),
+turned the pitch into "I cleaned my room!":
+- A kid shouts "I cleaned my room!" from upstairs. He means it. That is the agent saying "done".
+- Mum does not argue. She opens the door and looks. That is "prove it".
+- She looks under the bed, where everything was pushed. That is a test that can fail.
 
-Nobody retells "rule extraction". Everybody retells the cumin. The full case, with what went wrong,
-is in `references/worked-example-grandma.md`. Read it before your first run.
+Nobody retells "verified agent output". Everybody retells the bed. The full run, with all six
+options and what the check caught, is in `references/worked-example-clean-room.md`. Read it
+before your first run.
 
 ## When to use
 
 - A pitch, demo, all-hands slot, sales talk or change announcement that has to be remembered.
-- "It is boring", "it is confusing", "it needs a hook", "like the grandma thing".
+- "It is boring", "it is confusing", "it needs a hook", "like the clean room story".
 - The person only asks for ideas. Steps 1 and 2 are the whole job then.
 
 ## When not to use
@@ -58,8 +59,8 @@ Before inventing anything, write 5 to 8 lines:
 - **The thing** in one sentence.
 - **Its parts:** the 3 to 6 pieces the talk must show: the input, the hidden problem, the
   consequence, how anyone notices, what the product does.
-- **The causal chain:** what leads to what. "A reason lives in one head, so the copies drift, so
-  things break, so nobody knows why, until someone finds it and writes it down."
+- **The causal chain:** what leads to what. "An agent is fast and sure of itself, so it says
+  'done', so everyone nods, so nobody looks, so the mistake ships."
 - **The setting:** audience, minutes, language, room or call, and the person's own rules (words to
   avoid, the look, the music).
 - **The facts:** every number, price, result and promise the person gave, in their words. Nothing
@@ -84,8 +85,8 @@ Give your pick first, with one line of why. Offer a mix (opener, main story, clo
 is clearly stronger. Then ask the person to choose, and **stop**.
 One-shot request (the person asked for the finished talk in one go, or cannot answer): build the
 top-scored story, say that you picked it and why, and offer the next two in one line.
-Why: the pick is a matter of taste and of knowing the room. In the worked example the person chose
-Grandma over a story that scored higher. Warmth beat coverage, and the gaps were closed afterwards.
+Why: the pick is a matter of taste and of knowing the room. In the worked example the top two
+stories were one point apart. Only the person knows which one their room will smile at.
 
 ### 3. Close the gaps and lock the ledger
 
@@ -93,9 +94,10 @@ Every `(no match)` part gets a story element, or it is marked `(plain)` and the 
 plainly. Then write the ledger: the real part, its story element, the first beat it appears in.
 **One story element never means two things.** If a second meaning is needed, pick a new element.
 
-Pick the one concrete detail that carries the secret: "she added the cumin at the very end, or it
-turns bitter." Keep the story gentle. The loss is the softest true version (Grandma retires, she
-does not die), nobody is to blame, and the person who knows is the expert, never the joke.
+Pick the one concrete detail that carries the point: "he pushed it all under the bed." Keep the
+story gentle. A loss is its softest true version (a move or a retirement, never a death), nobody
+is to blame, and nobody in the story is the joke. In the worked example the kid is sincere and
+quick, never lazy, and Mum is calm, never angry.
 Why: the ledger is the contract. Each slide line, spoken line and video scene is checked against it.
 
 ### 4. Write the talk file
@@ -105,7 +107,7 @@ step 1, the ledger and one beat per slide with its seconds, one visible `Line:` 
 `Say:` text. Take the seconds from its rows for 3, 5 and 10 minutes. Mark:
 - the hook: the audience takes part within the first 10 seconds, however long the hook beat is,
   and the product is not named in the first 15 seconds
-- the turn: "Our code has grandmas too", then the ledger said out loud
+- the turn: "Our coding agents shout it too", then the ledger said out loud
 - where the talk leaves the story and speaks plainly
 - the peak: the live demo, with a plan B
 - the end: a real object from the story, and a tagline that calls back to the opening
@@ -191,9 +193,9 @@ Not checked: <what no script or reader verified>
 
 ## Common mistakes
 
-- Choosing a theme ("something about knowledge") in place of a mechanism. It gives libraries and
-  brains.
+- Choosing a theme ("something about trust") in place of a mechanism. It gives handshakes and
+  shields.
 - Five variants of one kitchen offered as five options.
 - A story so complete that the talk never leaves it. The product gets plain words too.
 - Adding a slide and not saying what it did to the time.
-- An iceberg, a rocket, a puzzle piece or a lighthouse. The cure is one named dish, spice or moment.
+- An iceberg, a rocket, a puzzle piece or a lighthouse. The cure is one named dish, toy or moment.

@@ -40,9 +40,10 @@ Some people say a talk should be all content. Others say it should be fun. A jok
 content is decoration, and the room forgets both. `story-or-snore` makes the story carry the
 content: every story part stands for one real part, and a part with no match is said plainly.
 
-The example it ships with: a pitch for "a tool that finds business rules hidden in code" became
-"Grandma's lentil soup". The recipe card is the ticket. Grandma adding the cumin at the very end
-is the rule in the code. Four bitter soups are what the logs show after she retires.
+The example it ships with is the skill run on this marketplace. "Three plugins that make a coding
+agent prove its work" became "I cleaned my room!". The kid who shouts it means it: that is the
+agent saying "done". Mum does not argue. She opens the door and looks under the bed, where
+everything was pushed: that is a test that can fail.
 
 - **It offers, you pick.** Each option shows its gaps as `(no match)` and the first place it
   breaks. It never develops a story you did not choose.
