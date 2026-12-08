@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="860" alt="raise-the-bar: Claude Code plugins. Let the agent write the code. Keep the decision to ship.">
+<img src="assets/hero.svg" width="860" alt="raise-the-bar: Claude Code plugins. Make the agent prove its work. Keep the decision to ship.">
 
 **No YOLO. No slop. No echo chamber. Your agent has to prove it.**
 
@@ -180,8 +180,8 @@ ideas run through everything here:
 3. **A person decides production.** The approval names one commit, expires, and is read from what
    the human typed. The agent cannot produce it.
 
-Generalised from the setup behind a production web and mobile app, rewritten to be driven by one
-config file with no project-specific rules.
+Generalised from the setup behind a private side project (a web and mobile app), rewritten to be
+driven by one config file with no project-specific rules.
 
 ## Honest limits
 
