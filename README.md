@@ -128,6 +128,353 @@ is traced to a source or marked as assumed. The fifth skill tells the decision t
 
 [Read more](plugins/no-echo/README.md)
 
+## How the main skills work, step by step
+
+**The idea behind all of them:** AI makes mistakes and often says "done" too early. Each skill makes the AI prove its work, in one way, before anyone trusts it.
+
+Words you need:
+
+- **Test**: a small program that checks the code gives the right result.
+- **Pass / fail**: the test found no mistake / the test found a mistake. Developers say green / red.
+- **Bug**: a mistake in the code.
+- **Push**: send the code to the shared copy that the team and the website use.
+- **Review**: a second reader checks the work.
+
+In the diagrams:
+
+- **White:** a step.
+- **Purple:** a check. A test, a measurement or a second AI looks for a mistake.
+- **Red:** a person decides.
+- **Green:** what you get at the end.
+- **Dashed arrow:** go round again.
+
+Open a skill to see how it works.
+
+<details>
+<summary><b><code>done-done</code></b> (no-yolo): The AI may only say "done" when it has proof.</summary>
+
+**Problem:** AI often says "done, it works" without trying it.
+
+**Example:** The AI fixes the login page. Before it says "done", it must open the page and log in for real.
+
+```mermaid
+flowchart TD
+  s1["1 · Write in one sentence what should work now."]
+  s2["2 · Choose the checks: small change, few checks. Big change, more checks."]
+  s3["3 · Run the tests for real, not from memory."]
+  s4["4 · Open the real page and look at it."]
+  s5["5 · Check what is outside the code: settings and the database."]
+  s6["6 · Try the hard cases: empty, very long, an error."]
+  s7(["7 · Say clearly what is proven and what is not."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  s6 --> s7
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s2,s5,s6 s
+  class s3,s4 c
+  class s7 r
+```
+
+</details>
+
+<details>
+<summary><b><code>you-shall-not-push</code></b> (no-yolo): Code goes out only after tests, a review and a yes from a person.</summary>
+
+**Problem:** An AI could send broken code to the live website in one second.
+
+**Example:** The AI wants to send a change. A guard blocks it until the tests pass and a person types "approve".
+
+```mermaid
+flowchart TD
+  s1["1 · Look at what will be sent."]
+  s2["2 · Run all the tests."]
+  s3["3 · A second AI reads the change and looks for problems. It cannot change anything."]
+  s4["4 · Fix the serious problems."]
+  s5["5 · Write a short report and save it."]
+  s6{{"6 · For the live website: stop. A person types the yes."}}
+  s7(["7 · Send the code."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  s6 --> s7
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s4,s5 s
+  class s2,s3 c
+  class s6 g
+  class s7 r
+```
+
+</details>
+
+<details>
+<summary><b><code>show-me-red</code></b> (no-slop): Checks that the tests really catch mistakes.</summary>
+
+**Problem:** A test can pass even when the code is broken. Then the test is useless.
+
+**Example:** The AI breaks the price on purpose: 10 € becomes 0 €. The test must now fail. If it still passes, it is a bad test.
+
+```mermaid
+flowchart TD
+  s1["1 · List what the change does."]
+  s2["2 · Write one test for each thing, also for the errors."]
+  s3["3 · Each test checks the exact result, for example '10.00 €'."]
+  s4["4 · Break the code on purpose. The right test must fail."]
+  s5["5 · Repair it. The test must pass again."]
+  s6(["6 · A list: which tests are good, which are missing."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s2,s3 s
+  class s4,s5 c
+  class s6 r
+```
+
+</details>
+
+<details>
+<summary><b><code>most-wanted-bugs</code></b> (no-slop): A bug hunt where every bug must be proven.</summary>
+
+**Problem:** AI finds many "bugs" that are not real. You lose time on them.
+
+**Example:** Three AIs search the payment code. A fourth AI tries to prove each bug is false. Only the bugs that pass this get fixed.
+
+```mermaid
+flowchart TD
+  s1["1 · Choose one part of the app to search."]
+  s2["2 · Several AIs search for bugs, each in a different place."]
+  s3["3 · Another AI tries to prove each bug is not real."]
+  s4["4 · Fix the real bugs, the worst first."]
+  s5["5 · Prove each fix with a test: it fails before, it passes after."]
+  s6["6 · New bugs found? Search again. None? Stop."]
+  s7(["7 · A report of what was fixed."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  s6 --> s7
+  s6 -.->|again| s2
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s2,s4,s6 s
+  class s3,s5 c
+  class s7 r
+```
+
+</details>
+
+<details>
+<summary><b><code>who-let-you-in</code></b> (no-yolo): A security check: can a stranger get in?</summary>
+
+**Problem:** One small hole, like a form with no check, can let an attacker read other people's data.
+
+**Example:** The AI lists every way into the app: pages, forms, file uploads. Then it looks for one that is open by mistake.
+
+```mermaid
+flowchart TD
+  s1["1 · Write in one sentence what is checked."]
+  s2["2 · List every way into the app."]
+  s3["3 · Look for weak points. Only read, never change."]
+  s4["4 · A second AI tries to prove each weak point is false."]
+  s5["5 · Sort them: what can an attacker really reach?"]
+  s6(["6 · A report, and proof that nothing was changed."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s2,s3,s5 s
+  class s4 c
+  class s6 r
+```
+
+</details>
+
+<details>
+<summary><b><code>idea-to-ta-da</code></b> (no-slop): From an idea to working code, with a plan first.</summary>
+
+**Problem:** AI starts coding too fast and builds the wrong thing.
+
+**Example:** "Add a dark mode." First the AI checks what exists, writes a short plan, has it checked, and only then codes.
+
+```mermaid
+flowchart TD
+  s1["1 · Look at what already exists in the code."]
+  s2["2 · Say the wish in one sentence, and the smallest useful version."]
+  s3["3 · Think of what the words do not say: phones, errors, other languages."]
+  s4["4 · Write a plan: the steps, the files, the tests."]
+  s5["5 · Check the plan before writing any code."]
+  s6["6 · Build it in a separate copy, so the main code stays clean."]
+  s7["7 · Prove it: run the tests and open the real app."]
+  s8(["8 · A report: what was built and how it was proven."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  s6 --> s7
+  s7 --> s8
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s2,s3,s4,s6 s
+  class s5,s7 c
+  class s8 r
+```
+
+</details>
+
+<details>
+<summary><b><code>you-had-one-job</code></b> (no-slop): Checks the AI did exactly what was asked: all of it, and nothing extra.</summary>
+
+**Problem:** AI often forgets one part of the request, or changes things nobody asked for.
+
+**Example:** The request has 3 parts. The AI shows proof for each part, and explains every change it made.
+
+```mermaid
+flowchart TD
+  s1["1 · Copy the request word for word. Cut it into small parts."]
+  s2["2 · All of it: for each part, show the code and the proof."]
+  s3["3 · Nothing extra: every change must belong to one part."]
+  s4["4 · Run it: a check that a person can repeat."]
+  s5(["5 · Each part: done, or still open. Open parts come first."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1 s
+  class s2,s3,s4 c
+  class s5 r
+```
+
+</details>
+
+<details>
+<summary><b><code>find-the-snail</code></b> (no-slop): Finds why a page is slow, with real numbers.</summary>
+
+**Problem:** People guess why it is slow, and fix the wrong thing.
+
+**Example:** The menu takes 4 seconds to open. The AI measures: 3 of them are one database search. So that gets fixed first.
+
+```mermaid
+flowchart TD
+  s1["1 · Pick one slow action, for example 'open the menu'."]
+  s2["2 · Measure how long it takes."]
+  s3["3 · Split the time: internet, server, database, screen."]
+  s4["4 · Read the code of the slowest part first."]
+  s5["5 · Prove the cause with a measurement."]
+  s6(["6 · A list of fixes, biggest gain first. It changes no code itself."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s2,s3,s4 s
+  class s5 c
+  class s6 r
+```
+
+</details>
+
+<details>
+<summary><b><code>homework-for-humans</code></b> (no-slop): Makes simple test cards, so a person can test the app by hand.</summary>
+
+**Problem:** Some things only a person can check, like how the app feels on a real phone.
+
+**Example:** One card: "Open the app. Tap Menu. You see 5 dishes. PASS or FAIL?"
+
+```mermaid
+flowchart TD
+  s1["1 · Read the real code of each screen."]
+  s2["2 · Make one card for each thing to test."]
+  s3["3 · Each step is one action: one tap, or one text to type."]
+  s4["4 · Each result gets a box: PASS or FAIL."]
+  s5["5 · The AI tries one card itself first."]
+  s6{{"6 · A person does the cards and ticks the boxes."}}
+  s7["7 · A FAIL? Try it two more times before calling it a bug."]
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  s6 --> s7
+  s7 -.->|again| s6
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s2,s3,s4,s7 s
+  class s5 c
+  class s6 g
+```
+
+</details>
+
+<details>
+<summary><b><code>let-them-fight</code></b> (no-echo): AI roles argue, to make one business decision.</summary>
+
+**Problem:** If you ask one AI, it often just agrees with you.
+
+**Example:** "Should we raise the price?" A buyer, a user and a finance person each answer alone, then argue. At the end: one decision with a score.
+
+```mermaid
+flowchart TD
+  s1["1 · Write the question and the facts."]
+  s2["2 · Choose the roles, for example buyer, user, finance."]
+  s3["3 · Round 1: each role answers alone."]
+  s4["4 · Check the facts they use."]
+  s5["5 · Round 2: the roles attack each other's answers."]
+  s6["6 · Everyone agrees too fast? A warning."]
+  s7(["7 · One decision, with a score for each option."])
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+  s5 --> s6
+  s6 --> s7
+  classDef s fill:#ffffff,stroke:#8c959f,color:#24292f
+  classDef c fill:#e8dcff,stroke:#6f42c1,stroke-width:2px,color:#3b1f7a
+  classDef g fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#82071e
+  classDef r fill:#dafbe1,stroke:#1a7f37,color:#0f3d1c
+  class s1,s2,s3 s
+  class s4,s5,s6 c
+  class s7 r
+```
+
+</details>
+
 ## Renamed in 0.3.0
 
 If you used 0.2: the plugins and skills have new names, and the old slash commands no longer
